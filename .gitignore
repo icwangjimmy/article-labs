@@ -8,5 +8,5 @@ build/
 dist/
 models/
 tmp/
-data/raw/*.pdf
-data/derived/*.pdf
+**/data/raw/*.pdf
+**/data/derived/*.pdf

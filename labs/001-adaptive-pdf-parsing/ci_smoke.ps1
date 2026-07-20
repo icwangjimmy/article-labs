@@ -29,7 +29,7 @@ try {
     }
     Invoke-CheckedPython -Arguments @("-m", "pip", "install", "-r", "requirements-ci.txt")
     Invoke-CheckedPython -Arguments @("-m", "pip", "install", "-e", ".", "--no-deps", "--no-build-isolation")
-    Invoke-CheckedPython -Arguments @("scripts\generate_control_data.py")
+    Invoke-CheckedPython -Arguments @("scripts/generate_control_data.py")
     Invoke-CheckedPython -Arguments @("-m", "pytest", "-q")
 }
 finally {

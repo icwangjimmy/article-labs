@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
   "lab_id": "001",
-  "generated_at": "2026-07-20T08:08:00.746724+00:00",
+  "generated_at": "2026-07-20T10:41:55.806044+00:00",
   "file_count": 37,
   "total_bytes": 1657795,
   "files": [
     {
       "path": "ci_smoke.ps1",
       "bytes": 1146,
-      "sha256": "6a12ddd90415410031a987bbe64da35ca3a53605935d4579c7e8f5dc053667e9"
+      "sha256": "0ba7f5debd01269e58dd344d15a30fc6e80e29088012b51486a1e2aefab6f36c"
     },
     {
       "path": "data/ground_truth.csv",
@@ -98,7 +98,7 @@
     {
       "path": "PACK_AUDIT.json",
       "bytes": 158,
-      "sha256": "8c15730360fd800087fa415ef6717d87a958860ad268dcf2026eca0a315b77b1"
+      "sha256": "8e177889b752a464224f74a0b2885bab472172cadd83e71d10c5ecf0508a09a0"
     },
     {
       "path": "pyproject.toml",
