@@ -1,0 +1,6 @@
+document_id,page_num,page_type,expected_escalation,expected_route,label_note,label_set,selection_basis
+synthetic-mixed-layout.pdf,1,native_text,0,baseline,simple negative control,synthetic_control,designed_control
+synthetic-mixed-layout.pdf,2,flat_table,1,layout,short cells with table caption,synthetic_control,designed_control
+synthetic-mixed-layout.pdf,3,opaque_figure,1,vision,diagram labels exist only in pixels,synthetic_control,designed_control
+synthetic-mixed-layout.pdf,4,two_column,1,layout,two durable line-start bands,synthetic_control,designed_control
+synthetic-mixed-layout.pdf,5,image_only_scan,1,ocr,full-page raster image with no text layer,synthetic_control,designed_control

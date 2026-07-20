@@ -1,0 +1,21 @@
+name: smoke-tests
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        lab: ["labs/001-adaptive-pdf-parsing"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run lab smoke test
+        shell: pwsh
+        run: ./${{ matrix.lab }}/ci_smoke.ps1

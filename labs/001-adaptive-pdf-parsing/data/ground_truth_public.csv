@@ -1,0 +1,33 @@
+document_id,page_num,page_type,expected_escalation,expected_route,label_note,label_set,selection_basis
+attention-is-all-you-need.pdf,1,native_text,0,baseline,title and abstract with native reading order,public_manual,baseline_spot_check
+attention-is-all-you-need.pdf,2,native_text,0,baseline,dense native text and equations,public_manual,baseline_spot_check
+attention-is-all-you-need.pdf,3,opaque_figure,1,vision,model architecture is carried by a raster figure,public_manual,all_flagged_public
+attention-is-all-you-need.pdf,4,opaque_figure,1,vision,attention diagrams contain semantic nodes and arrows,public_manual,all_flagged_public
+attention-is-all-you-need.pdf,5,native_text,0,baseline,native prose and equations,public_manual,baseline_spot_check
+attention-is-all-you-need.pdf,6,flat_table,1,layout,Table 1 structure is flattened by basic text extraction,public_manual,all_flagged_public
+attention-is-all-you-need.pdf,7,native_text,0,baseline,native prose and equations,public_manual,baseline_spot_check
+attention-is-all-you-need.pdf,8,flat_table,1,layout,Table 2 needs cell and header structure,public_manual,all_flagged_public
+attention-is-all-you-need.pdf,9,flat_table,1,layout,Table 3 contains sparse cells and grouped rows,public_manual,all_flagged_public
+attention-is-all-you-need.pdf,10,flat_table,1,layout,Table 4 needs row and column structure,public_manual,all_flagged_public
+attention-is-all-you-need.pdf,11,native_text,0,baseline,references remain readable as native text,public_manual,baseline_spot_check
+nist-csf-2.0.pdf,1,semantic_cover,1,vision,cover graphic carries the six CSF functions,public_manual,all_flagged_public
+nist-csf-2.0.pdf,2,native_text,0,baseline,abstract audience and reader notes,public_manual,baseline_spot_check
+nist-csf-2.0.pdf,3,native_text,0,baseline,acknowledgments page,public_manual,baseline_spot_check
+nist-csf-2.0.pdf,4,native_text,0,baseline,table of contents does not require vision despite small decorative images,public_manual,all_flagged_public
+nist-csf-2.0.pdf,5,native_text,0,baseline,native preface prose,public_manual,baseline_spot_check
+nist-csf-2.0.pdf,6,native_text,0,baseline,native introductory prose,public_manual,baseline_spot_check
+nist-csf-2.0.pdf,7,native_text,0,baseline,native overview prose,public_manual,baseline_spot_check
+nist-csf-2.0.pdf,8,opaque_figure,1,vision,CSF Core hierarchy is represented as a diagram,public_manual,all_flagged_public
+nist-csf-2.0.pdf,9,native_text,0,baseline,native function descriptions and boxed prose,public_manual,baseline_spot_check
+nist-csf-2.0.pdf,10,opaque_figure,1,vision,CSF function relationships are represented visually,public_manual,all_flagged_public
+nist-csf-2.0.pdf,11,opaque_figure,1,vision,profile workflow contains ordered diagram steps,public_manual,all_flagged_public
+nist-csf-2.0.pdf,12,native_text,0,baseline,native ordered workflow prose,public_manual,baseline_spot_check
+nist-csf-2.0.pdf,13,opaque_figure,1,vision,tier staircase is a semantic diagram,public_manual,all_flagged_public
+nist-csf-2.0.pdf,14,native_text,0,baseline,native resource prose,public_manual,baseline_spot_check
+nist-csf-2.0.pdf,15,opaque_figure,1,vision,risk communication flow is a semantic diagram,public_manual,all_flagged_public
+nist-csf-2.0.pdf,16,native_text,0,baseline,native explanatory prose,public_manual,baseline_spot_check
+nist-csf-2.0.pdf,17,native_text,0,baseline,native explanatory prose,public_manual,baseline_spot_check
+nist-csf-2.0.pdf,18,opaque_figure,1,vision,cybersecurity and privacy overlap is a semantic diagram,public_manual,all_flagged_public
+nist-csf-2.0.pdf,20,flat_table,1,layout,CSF Core category table needs cell structure,public_manual,all_flagged_public
+nist-csf-2.0.pdf,29,flat_table,1,layout,CSF tiers table needs row and column structure,public_manual,all_flagged_public
+nist-csf-2.0.pdf,30,flat_table,1,layout,continuation of the CSF tiers table,public_manual,all_flagged_public

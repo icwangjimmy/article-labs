@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "lab_id": "001",
+  "slug": "adaptive-pdf-parsing",
+  "title": "自适应 PDF 解析：免费复现实验",
+  "verified_date": "2026-07-20",
+  "article_status": "微信公众号待发布",
+  "expected_metrics": {
+    "pages": 52,
+    "successful_pages": 52,
+    "table_localization_recall": 1.0,
+    "controlled_grid_exact_match": true,
+    "ocr_text_similarity": 1.0,
+    "rapidocr_label_recall": 1.0,
+    "smolvlm_label_recall": 0.75
+  },
+  "source_article_slug": "adaptive-pdf-parsing-reproduction"
+}

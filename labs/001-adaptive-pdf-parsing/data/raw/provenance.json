@@ -1,0 +1,22 @@
+{
+  "sources": [
+    {
+      "filename": "attention-is-all-you-need.pdf",
+      "title": "Attention Is All You Need",
+      "url": "https://arxiv.org/pdf/1706.03762",
+      "source_page": "https://arxiv.org/abs/1706.03762",
+      "downloaded_at": "2026-07-19T06:42:57.548214+00:00",
+      "bytes": 2215244,
+      "sha256": "bdfaa68d8984f0dc02beaca527b76f207d99b666d31d1da728ee0728182df697"
+    },
+    {
+      "filename": "nist-csf-2.0.pdf",
+      "title": "The NIST Cybersecurity Framework (CSF) 2.0",
+      "url": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=957258",
+      "source_page": "https://www.nist.gov/publications/nist-cybersecurity-framework-csf-20",
+      "downloaded_at": "2026-07-19T06:43:00.155459+00:00",
+      "bytes": 1518858,
+      "sha256": "3c31f46fee98cac0c4323453e5109291a213b4de7fef8c058af9bf67f717433c"
+    }
+  ]
+}

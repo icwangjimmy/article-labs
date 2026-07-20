@@ -1,0 +1,38 @@
+{
+  "scored_pages": 37,
+  "true_positive": 20,
+  "true_negative": 17,
+  "false_positive": 0,
+  "false_negative": 0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1": 1.0,
+  "accuracy": 1.0,
+  "route_accuracy": 1.0,
+  "by_label_set": {
+    "public_manual": {
+      "scored_pages": 32,
+      "true_positive": 16,
+      "true_negative": 16,
+      "false_positive": 0,
+      "false_negative": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "accuracy": 1.0,
+      "route_accuracy": 1.0
+    },
+    "synthetic_control": {
+      "scored_pages": 5,
+      "true_positive": 4,
+      "true_negative": 1,
+      "false_positive": 0,
+      "false_negative": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "accuracy": 1.0,
+      "route_accuracy": 1.0
+    }
+  }
+}

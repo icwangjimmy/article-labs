@@ -1,0 +1,81 @@
+{
+  "pages": 52,
+  "successful_pages": 52,
+  "failed_pages": 0,
+  "execution_success_rate": 1.0,
+  "by_route": {
+    "baseline": {
+      "pages": 32,
+      "successful": 32,
+      "total_seconds": 0.630176,
+      "mean_seconds": 0.019693
+    },
+    "layout": {
+      "pages": 9,
+      "successful": 9,
+      "total_seconds": 13.873489,
+      "mean_seconds": 1.541499
+    },
+    "ocr": {
+      "pages": 1,
+      "successful": 1,
+      "total_seconds": 2.78409,
+      "mean_seconds": 2.78409
+    },
+    "vision": {
+      "pages": 10,
+      "successful": 10,
+      "total_seconds": 88.67621,
+      "mean_seconds": 8.867621
+    }
+  },
+  "layout": {
+    "scored_flat_table_pages": 8,
+    "detected_flat_table_pages": 8,
+    "table_localization_recall": 1.0,
+    "controlled_grid_exact_match": true,
+    "controlled_grid_shape": [
+      12,
+      4
+    ],
+    "public_complex_table_structure_scored": false
+  },
+  "ocr_control": {
+    "text_similarity": 1.0,
+    "recognized_lines": 15,
+    "mean_confidence": 0.98985
+  },
+  "vision_control": {
+    "expected_labels": [
+      "ANSWER",
+      "CHEAP",
+      "HEAVY",
+      "SOURCE"
+    ],
+    "rapidocr_label_recall": 1.0,
+    "vlm_label_recall": 0.75,
+    "vlm_descriptions": [
+      "CHEAP is connected with SOURCE which is then connected with HEAVY."
+    ]
+  },
+  "gpu": {
+    "layout_phase": {
+      "cuda_available": true,
+      "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+      "allocated_mb": 375.09,
+      "reserved_mb": 1334.0,
+      "peak_allocated_mb": 994.951,
+      "vram_mb": 8187.562
+    },
+    "vision_phase": {
+      "cuda_available": true,
+      "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+      "allocated_mb": 672.754,
+      "reserved_mb": 1436.0,
+      "peak_allocated_mb": 1126.081,
+      "vram_mb": 8187.562
+    }
+  },
+  "rapidocr_initialization_seconds": 0.721779,
+  "total_wall_seconds": 120.532193
+}
